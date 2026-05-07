@@ -10,10 +10,11 @@ increaseBtn.onclick = function(){
   counter++;
   counterLabel.textContent = counter;
 }
-
 decreaseBtn.onclick = function(){
-  counter--;
-  counterLabel.textContent = counter;
+  if (counter > 0) {
+    counter--;
+    counterLabel.textContent = counter;
+  }
 }
 
 
