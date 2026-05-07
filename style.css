@@ -1,0 +1,51 @@
+#counterLabel{
+   display:block;
+   text-align:center;
+   font-size:6em;
+   color:rgb(0, 0, 0)
+
+}
+
+#btncontainer{
+    text-align:center;
+
+}
+
+
+.buttons{
+    padding: 10px;
+    font-size:1.5em;
+    color:rgb(217, 217, 217);
+    background-color:rgb(48, 96, 199);
+    border-radius:5px;
+    cursor:pointer;
+    transition:background-color 0.25s;
+
+    
+}
+.buttons:hover{
+    background-color:rgb(255, 0, 251)
+}
+
+.imran{
+    text-align:center;
+    font-size:1.5em;
+    font-family:'Courier New', Courier, monospace;
+    color:rgb(233, 233, 233);
+    background-color:rgb(89, 93, 206);
+    padding:10px;
+    border-radius:50px;
+    
+}
+
+.container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+
+    background-size:cover;
+    background-position:center;
+
+}
